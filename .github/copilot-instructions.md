@@ -9,8 +9,9 @@ automation reads — treat this repo as a write-only log, not an input to anythi
 
 - **Runtime:** None — no application code, package manifest, or build step.
 - **Content:** Markdown docs (`AGENTS.md`, `CLAUDE.md`, `README.md`) and dated history files.
-- **CI:** GitHub Actions thin caller stubs that invoke first-party reusable workflows in
-  `combsmith/.github` / `combsmith/.github-private`.
+- **CI:** GitHub Actions workflows — a mix of patterns: some are thin caller stubs invoking
+  reusable workflows in `combsmith/.github` / `combsmith/.github-private`, others have
+  local jobs for event bridging, and some are self-contained or dispatch via `gh workflow run`.
 - **Testing:** None in-repo; reusable workflows are tested in their source repos.
 - **Linting:** None configured in-repo.
 
