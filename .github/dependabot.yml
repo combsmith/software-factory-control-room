@@ -1,0 +1,12 @@
+# Dependabot configuration — GitHub Actions ecosystem only (no application ecosystems).
+# Standard: https://github.com/combsmith/.github/blob/main/standards/dependabot-policy.md
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 10
+    labels:
+      - "security"
+      - "dependencies"
